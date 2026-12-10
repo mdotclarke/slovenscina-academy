@@ -1148,27 +1148,6 @@ export const MODULES: CurriculumModule[] = [...RAW_L, ...EXTRA_MODULES]
   }))
   .sort((a, b) => TIER_ORDER[a.tier as CEFRTier] - TIER_ORDER[b.tier as CEFRTier]);
 
-export const VIDEOS = [
-  {id:"v1",lvl:"A1 Video · 0:45",t:"Naročanje kave v Ljubljani",enTitle:"Ordering Coffee in a Ljubljana Café",speaker:"Maja & Luka",poster:"cafe",
-   lines:[{sl:"Dober dan! Izvolite, kaj boste naročili?",en:"Good day! What will you order?"},{sl:"Dober dan! Eno podaljšano kavo z ovsenim mlekom, prosim.",en:"Good day! One long coffee with oat milk, please."},{sl:"Bo to za tukaj ali za s seboj?",en:"For here or to go?"},{sl:"Tukaj bom spil, hvala lepa!",en:"I'll drink it here, thank you!"}],
-   q:"Kakšno mleko naroči Luka?",opts:["Ovseno mleko (Oat milk)","Navadno mleko (Regular milk)","Brez mleka (Without milk)"],a:0},
-  {id:"v2",lvl:"A1 · Everyday",t:"Pozdrav in spoznavanje",enTitle:"Greetings and introductions",speaker:"Nina & Mark",poster:"greetings",
-   lines:[{sl:"Živjo! Jaz sem Nina. Kako ti je ime?",en:"Hi! I'm Nina. What's your name?"},{sl:"Ime mi je Mark. Me veseli.",en:"My name is Mark. Nice to meet you."},{sl:"Od kod pa si?",en:"Where are you from?"},{sl:"Iz Kanade sem, zdaj pa živim v Ljubljani.",en:"I'm from Canada, but now I live in Ljubljana."}],
-   q:"Kje Mark trenutno živi?",opts:["V Ljubljani","V Kanadi","V Mariboru"],a:0},
-  {id:"v3",lvl:"A2 · Travel",t:"Na železniški postaji",enTitle:"At the railway station",speaker:"Potnica & Uslužbenec",poster:"station",
-   lines:[{sl:"Dober dan. Kdaj odpelje naslednji vlak za Celje?",en:"Good day. When does the next train to Celje leave?"},{sl:"Ob enajstih in deset minut.",en:"At eleven ten."},{sl:"S katerega tira?",en:"From which platform?"},{sl:"Z drugega tira. Na zaslonu preverite morebitne spremembe.",en:"Platform two. Check the screen for any changes."}],
-   q:"S katerega tira odpelje vlak?",opts:["Z drugega tira","S prvega tira","S tretjega tira"],a:0},
-  {id:"v4",lvl:"A2 · Social",t:"Dogovor za konec tedna",enTitle:"Making weekend plans",speaker:"Tina & Sara",poster:"weekend",
-   lines:[{sl:"Imaš v soboto kaj časa?",en:"Do you have any time on Saturday?"},{sl:"Popoldne sem prosta. Kaj predlagaš?",en:"I'm free in the afternoon. What do you suggest?"},{sl:"Lahko greva na sprehod ob Ljubljanici.",en:"We could go for a walk by the Ljubljanica."},{sl:"Odlično! Dobiva se ob treh.",en:"Great! Let's meet at three."}],
-   q:"Kdaj se bosta dobili?",opts:["Ob treh","Ob dveh","Zjutraj ob osmih"],a:0},
-  {id:"v5",lvl:"B1 · Professional",t:"Kratki projektni sestanek",enTitle:"A short project meeting",speaker:"Vodja & Sodelavka",poster:"meeting",
-   lines:[{sl:"Kako daleč smo z novo spletno stranjo?",en:"How far along are we with the new website?"},{sl:"Osnovna različica je pripravljena, zdaj testiramo uporabniško izkušnjo.",en:"The basic version is ready; we're now testing the user experience."},{sl:"Ali lahko predstavitev pripravimo do petka?",en:"Can we prepare the presentation by Friday?"},{sl:"Da, če danes potrdimo končno besedilo.",en:"Yes, if we approve the final text today."}],
-   q:"Kaj še testirajo?",opts:["Uporabniško izkušnjo","Cene izdelkov","Novo pisarno"],a:0},
-  {id:"v6",lvl:"B2 · Discussion",t:"Razprava o mestnem prometu",enTitle:"Discussing urban transport",speaker:"Novinarka & Strokovnjak",poster:"city",
-   lines:[{sl:"Kaj bi po vašem mnenju najbolj zmanjšalo prometne zastoje?",en:"What, in your opinion, would reduce traffic congestion most?"},{sl:"Sama širitev cest dolgoročno ne zadostuje.",en:"Road expansion alone is not sufficient in the long term."},{sl:"Kaj bi bilo torej učinkovitejše?",en:"What would therefore be more effective?"},{sl:"Povezati je treba zanesljiv javni prevoz, varne kolesarske poti in premišljeno urbanistično načrtovanje.",en:"Reliable public transport, safe cycle routes and thoughtful urban planning need to be connected."}],
-   q:"Kaj sogovornik predlaga povezati?",opts:["Javni prevoz, kolesarske poti in urbanistično načrtovanje","Samo širše ceste","Parkirišča in nakupovalna središča"],a:0}
-];
-
 export const DECL = [
   { w: "kava", en: "coffee", g: "Feminine (-a)", s: ["kava", "kave", "kavi", "kavo", "kavi", "kavo"], d: ["kavi", "kav", "kavama", "kavi", "kavah", "kavama"], p: ["kave", "kav", "kavam", "kave", "kavah", "kavami"] },
   { w: "čaj", en: "tea", g: "Masculine inanimate (soft)", s: ["čaj", "čaja", "čaju", "čaj", "čaju", "čajem"], d: ["čaja", "čajev", "čajema", "čaja", "čajih", "čajema"], p: ["čaji", "čajev", "čajem", "čaje", "čajih", "čaji"] },

@@ -1,20 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Slovenščina Academy
 
-# Run and deploy your AI Studio app
+A CEFR A1–C2 Slovene learning app: structured modules, a grammar lab,
+interactive story chapters, branching conversation practice, video dialogues,
+graded readers, spaced-repetition flashcards, a word dictionary and a 60-second
+matching game, with Triglavček the dragon as study companion.
 
-This contains everything you need to run your app locally.
+Everything runs in the browser. Progress is saved in `localStorage`, and can be
+exported or restored from **Settings**.
 
-View your app in AI Studio: https://ai.studio/apps/1b95c4aa-12f1-4df2-82f6-91f92f6d6e90
+## Run locally
 
-## Run Locally
+Requires Node.js 20 or newer.
 
-**Prerequisites:**  Node.js
+```sh
+npm install
+npm run dev        # http://localhost:3000
+```
 
+## Scripts
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the dev server with hot reload |
+| `npm run build` | Build to `dist/`, including the offline single-file copy `dist/slovenscina-academy.html` |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Type-check with TypeScript |
+| `npm run check:content` | Check lesson data for broken conversation links, impossible answers and duplicates |
+
+## Offline copy
+
+`npm run build` also writes `dist/slovenscina-academy.html`, one file with all
+code and styles inlined, which can be opened directly or shared. The
+**Download Standalone HTML** button in Settings serves this file, so it always
+matches the current source.
+
+## Layout
+
+- `src/data/` – course content: curriculum modules, stories, conversations,
+  video dialogues, dictionary, grammar reference, mascot
+- `src/components/` – one component per screen or widget
+- `src/utils/` – saved-state handling and the mascot coach
+- `scripts/` – build and content-check scripts
