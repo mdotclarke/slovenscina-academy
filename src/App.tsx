@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { DashboardHome } from './components/DashboardHome';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { GrammarHub } from './components/GrammarHub';
 import { LearnModules } from './components/LearnModules';
 import { EvolutionModal, FloatingMascot, GlossaryModal, IntroModal, MascotHubTab, MascotReaction, WotdModal } from './components/Modals';
@@ -596,6 +597,7 @@ export default function App() {
         </aside>
 
         <main className="min-w-0 flex-1 max-w-[840px]">
+        <ErrorBoundary key={tab} area={tab} onRecover={() => setTab('home')}>
         {tab === 'home' && (
           <DashboardHome
             state={state}
@@ -887,6 +889,7 @@ export default function App() {
             onPreviewEvolution={handlePreviewEvolution}
           />
         )}
+        </ErrorBoundary>
         </main>
       </div>
 
