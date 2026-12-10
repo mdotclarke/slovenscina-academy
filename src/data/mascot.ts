@@ -451,13 +451,6 @@ export const GUARDIAN_STAGES = [
 export const TOTAL_EVOLUTION_STAGES = GUARDIAN_STAGES.length;
 export const STREAK_FREEZE_PRICE = 25;
 
-export function getMascotPresenceClass(stage: number): string {
-  if (stage >= 12) return 'mascot-presence-epic';
-  if (stage >= 9) return 'mascot-presence-high';
-  if (stage >= 7) return 'mascot-presence-mid';
-  return '';
-}
-
 export function getActiveStudyDays(state: UserState): number {
   return Object.values(state.days || {}).filter((xp) => xp > 0).length;
 }
@@ -631,16 +624,3 @@ export function getChapterSceneBackdrop(chapterId: number): string {
     <ellipse cx="440" cy="106" rx="170" ry="14" fill="#ffd67a" opacity="0.08"/>
   </svg>`;
 }
-
-export const HERO_BANNER_SVG = `<svg viewBox="0 0 400 118" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
-  <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2d174d"/><stop offset="55%" stop-color="#1a0d30"/><stop offset="100%" stop-color="#3d1a16"/></linearGradient></defs>
-  <rect width="400" height="118" fill="url(#g2)"/>
-  <circle cx="325" cy="30" r="22" fill="#e6b44c" opacity="0.24"/>
-  <polygon points="0,94 90,38 190,94" fill="#130824"/>
-  <polygon points="130,94 240,28 360,94" fill="#1d0e36"/>
-  <rect x="225" y="18" width="30" height="15" fill="#e6b44c" rx="2"/>
-  <rect x="236" y="9" width="8" height="10" fill="#d4521c"/>
-  <rect x="0" y="92" width="400" height="26" fill="#0b0614"/>
-  <text x="20" y="42" fill="#f5efe6" font-family="Georgia,serif" font-size="18" font-weight="bold">Slovenščina A1 → C2</text>
-  <text x="20" y="62" fill="#e6b44c" font-family="sans-serif" font-size="11.5">Structured Courses, Branching Conversations &amp; Story Mode</text>
-</svg>`;
