@@ -297,13 +297,19 @@ export function buildDragonSprint(state: UserState, currentView: NavTab): Dragon
   }
 
   // 3. Fill remaining up to 3 questions from active module + neighbors
+  // MODULES is sorted by CEFR tier, so module ids are not array positions:
+  // look up the module that actually follows the active one.
+  const activeIdx = MODULES.findIndex((m) => m.id === activeMod.id);
+  const previewMod = MODULES[Math.min(MODULES.length - 1, activeIdx + 1)] ?? activeMod;
   const candidatePool = shuffle([
     ...activeMod.w.map((w, i) => ({ w, key: `${activeMod.id}:${i}`, tag: `Module ${activeMod.id}` })),
-    ...MODULES[Math.min(MODULES.length - 1, activeMod.id)].w.map((w, i) => ({
-      w,
-      key: `${Math.min(MODULES.length, activeMod.id + 1)}:${i}`,
-      tag: 'Preview Challenge',
-    })),
+    ...(previewMod.id === activeMod.id
+      ? []
+      : previewMod.w.map((w, i) => ({
+          w,
+          key: `${previewMod.id}:${i}`,
+          tag: 'Preview Challenge',
+        }))),
   ]);
 
   for (const cand of candidatePool) {
