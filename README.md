@@ -99,4 +99,11 @@ A few open questions are being checked with native speakers, for example *dva dn
 
 ---
 
+## License
+
+- **Code** is [MIT](LICENSE): use it for anything, including your own language app.
+- **Course content** in `src/data/` (lessons, stories, dialogues, exercises and artwork) is [CC BY-NC 4.0](LICENSE-CONTENT): share and adapt it freely with credit, but not for commercial use.
+
+---
+
 *Hvala, ker se učite slovensko. Srečno!*
