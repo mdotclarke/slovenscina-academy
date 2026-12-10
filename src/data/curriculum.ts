@@ -375,7 +375,7 @@ const RAW_L: any[] = [
     ],
     g: {
       t: "Clitic Cluster Order & Irregular Plurals",
-      h: "<p>Order: <b>subordinator → auxiliary → reflexive → dative → accusative → je</b>.</p>"
+      h: "<p>Order: <b>subordinator → auxiliary → reflexive → dative → accusative → je</b>.</p><p>The future auxiliary (<b>bom, boš, bo…</b>) also comes after the pronouns: <b>Jutri ti ga bom dal.</b></p>"
     },
     w: [
       ["človek → ljudje", "person → people", "CHLO-vek", "m", "Na trgu je bilo veliko ljudi.", "There were many people in the square."],
@@ -395,7 +395,7 @@ const RAW_L: any[] = [
       reading: "V parku je bilo popoldne veliko ljudi in otrok. Ko sem srečala svojo hčerjo, mi je povedala, da sta se s prijateljico že odločili za študij v tujini. Svoj novi dežnik pa mi je včeraj posodila; pustila mi ga je na mizi.",
       prompt: "Combine an indirect object and direct object into a clitic chain: say who gave or sent something to whom (e.g., 'Poslala mi jo je...').",
       pron: "Remember the iconic exception for 3rd-person singular 'je': whereas 'sem/si/smo' precede pronoun clitics (Dal sem mu ga), 'je' ALWAYS moves to the very end of the clitic block (Dal mu ga je)!",
-      culture: "Possessive 'svoj' prevents ambiguity in Slovene: 'Brata pozna svoj avto' means his own car, whereas 'njegov avto' explicitly points to another man's car."
+      culture: "Possessive 'svoj' prevents ambiguity in Slovene: 'Brat pozna svoj avto' means his own car, whereas 'Brat pozna njegov avto' points to another man's car."
     }
   },
   {
@@ -410,7 +410,7 @@ const RAW_L: any[] = [
       h: "<p>Use invariant <b>ki</b> plus a resumptive pronoun.</p>"
     },
     w: [
-      ["kava, ki jo pijem", "the coffee that I drink", "KAH-va kee yo", "", "Kava prihaja iz Etiopije.", "The coffee comes from Ethiopia."],
+      ["kava, ki jo pijem", "the coffee that I drink", "KAH-va kee yo", "", "Kava, ki jo pijem vsako jutro, prihaja iz Etiopije.", "The coffee that I drink every morning comes from Ethiopia."],
       ["da bi (+ -l participle)", "in order to", "dah bee", "", "Prišel sem zgodaj, da bi se pripravil.", "I came early in order to prepare."],
       ["preden / potem ko", "before / after", "PREH-den", "", "Preden odideš, zakleni vrata.", "Before you leave, lock the door."],
       ["dokler (ne)", "while / until", "DOK-ler", "", "Počakaj tukaj, dokler se ne vrnem.", "Wait here until I return."],
@@ -427,7 +427,7 @@ const RAW_L: any[] = [
       reading: "Vsako jutro vstanem zgodaj, da bi imel dovolj časa za pripravo predavanj. Kava, ki jo pijem medtem ko pregledujem sporočila, mi vedno da energijo. Preden zapustim pisarno, vedno preverim, ali sem zaklenil vrata.",
       prompt: "Link two thoughts with 'ki' + resumptive pronoun ('film, ki sem ga gledal...') and state one goal using 'da bi'.",
       pron: "Note how 'dokler ne' switches polarity compared to English: 'Počakaj, dokler se ne vrnem' literally uses 'ne' for 'Wait until I return'.",
-      culture: "Unlike English which omits 'that' ('the coffee I drink'), Slovene NEVER drops 'ki' or the matching pronoun clitic ('kava, ki jo pijem')."
+      culture: "Unlike English which omits 'that' ('the coffee I drink'), Slovene never drops 'ki', and when 'ki' isn't the subject it needs a matching pronoun clitic ('kava, ki jo pijem' but 'človek, ki dela')."
     }
   },
   {
@@ -475,7 +475,7 @@ const RAW_L: any[] = [
     },
     w: [
       ["na Gorenjskem / na Primorskem", "in Gorenjska / Littoral", "nah go-REN-skem", "", "Na Gorenjskem so visoke gore.", "In Gorenjska there are high mountains."],
-      ["planinarjenje", "mountaineering", "plah-nee-NAR-yen-yeh", "n", "Pohodništvo je priljubljen šport.", "Hiking is a popular sport."],
+      ["planinarjenje", "mountaineering", "plah-nee-NAR-yen-yeh", "n", "Planinarjenje je v Sloveniji zelo priljubljeno.", "Mountaineering is very popular in Slovenia."],
       ["kulturna dediščina", "cultural heritage", "kool-TOOR-na", "f", "Slovenija ima bogato dediščino.", "Slovenia has a rich heritage."],
       ["gostoljubnost", "hospitality", "go-sto-LYOOB-nost", "f", "Slovenci so znani po gostoljubnosti.", "Slovenes are known for hospitality."],
       ["Prešernov dan", "Prešeren Day", "preh-SHER-nov", "m", "Osmi februar je kulturni praznik.", "February 8th is the cultural holiday."],
@@ -522,7 +522,7 @@ const RAW_L: any[] = [
       ],
       reading: "Po sprejetju novega zakona so se delovni postopki v hitro rastočih podjetjih močno posodobili. V mednarodnih ekipah se redno uporabljajo jasni standardi, pri čemer se spodbuja nenehno učenje ter poglobljeno razumevanje kakovosti.",
       prompt: "Rewrite two active sentences into Slovene passive forms—one using 'je bil/bila + -n/-t' and one reflexive 'se' construction—plus a verbal noun in '-nje'.",
-      pron: "Adverbial participles ending in '-oč / -eč' (upoštevajoč, glede na) are invariant—never decline them for gender or number!",
+      pron: "Adverbial participles ending in '-oč / -eč' (upoštevajoč, sedeč) are invariant—never decline them for gender or number!",
       culture: "In formal press releases and legal notices, Slovene strongly favours reflexive 'se' passives ('Tukaj se prodaja...') or verbal nouns ('odprtje razstave') over English-style 'by + agent' passives."
     }
   },
@@ -575,7 +575,7 @@ const RAW_L: any[] = [
       ["posledično", "consequently", "po-SLED-eech-no", "", "Povpraševanje raste, posledično širimo proizvodnjo.", "Demand grows; consequently we expand production."],
       ["vendarle", "nevertheless", "VEN-dar-leh", "", "Naloga je zahtevna, a vendarle izvedljiva.", "The task is demanding, yet achievable."],
       ["kritično razmišljanje", "critical thinking", "KREE-teech-no", "n", "Šola spodbuja kritično razmišljanje.", "The school encourages critical thinking."],
-      ["trajnostna mobilnost", "sustainable mobility", "TRAI-nost-na", "f", "Ljubljana vlaga v mobilnost.", "Ljubljana invests in mobility."]
+      ["trajnostna mobilnost", "sustainable mobility", "TRAI-nost-na", "f", "Ljubljana vlaga v trajnostno mobilnost.", "Ljubljana invests in sustainable mobility."]
     ],
     lab: {
       dialogue: [
@@ -606,8 +606,8 @@ const RAW_L: any[] = [
       ["Pridi pogledat!", "Come take a look!", "PREE-dee", "", "Pridi pogledat, kaj smo pripravili.", "Come take a look at what we prepared."],
       ["saj / pač", "after all / simply", "sai / pahch", "", "Saj veš, kako to gre.", "You know how it goes after all."],
       ["menda / baje", "supposedly", "MEN-da", "", "Menda bo zima mila.", "Supposedly winter will be mild."],
-      ["knjižni pogovorni jezik", "standard spoken Slovene", "KNYEEZH-nee", "m", "Obvladovanje zvrsti je znak ravni.", "Mastering registers is a sign of level."],
-      ["nedvoumno", "unambiguously", "ned-vo-OOM-no", "", "Poročilo nedvoumno potrjuje.", "The report confirms unambiguously."]
+      ["knjižni pogovorni jezik", "standard spoken Slovene", "KNYEEZH-nee", "m", "Na radiu pogosto slišimo knjižni pogovorni jezik.", "On the radio we often hear standard spoken Slovene."],
+      ["nedvoumno", "unambiguously", "ned-vo-OOM-no", "", "Poročilo nedvoumno potrjuje naše ugotovitve.", "The report unambiguously confirms our findings."]
     ],
     lab: {
       dialogue: [
@@ -636,10 +636,10 @@ const RAW_L: any[] = [
     w: [
       ["držati pesti", "to keep fingers crossed", "der-ZHAH-tee", "", "Držim pesti zate!", "Fingers crossed for you!"],
       ["priti na zeleno vejo", "to prosper", "PREE-tee", "", "Podjetje je prišlo na zeleno vejo.", "The company prospered."],
-      ["vzeti pod drobnogled", "to examine closely", "VZEH-tee", "", "Vzeli smo pod drobnogled vpliv.", "We examined the impact closely."],
+      ["vzeti pod drobnogled", "to examine closely", "VZEH-tee", "", "Vzeli smo pod drobnogled vpliv novih pravil.", "We examined the impact of the new rules closely."],
       ["lani zbrani podatki", "data collected last year", "LAH-nee", "m", "Lani zbrani podatki kažejo trend.", "Data collected last year show a trend."],
-      ["brez dlake na jeziku", "without mincing words", "brez DLAH-keh", "", "Pove svoje mnenje brez dlake.", "She states her opinion bluntly."],
-      ["celostna obravnava", "comprehensive treatment", "TSEH-lost-na", "f", "Problem zahteva obravnavo.", "The issue requires treatment."]
+      ["brez dlake na jeziku", "without mincing words", "brez DLAH-keh", "", "Vedno pove svoje mnenje brez dlake na jeziku.", "She always speaks her mind without mincing words."],
+      ["celostna obravnava", "comprehensive treatment", "TSEH-lost-na", "f", "Problem zahteva celostno obravnavo.", "The issue requires comprehensive treatment."]
     ],
     lab: {
       dialogue: [
@@ -668,9 +668,9 @@ const RAW_L: any[] = [
     w: [
       ["izsledki raziskave", "research findings", "eez-SLED-kee", "m", "Izsledki raziskave nakazujejo spremembo.", "Research findings indicate a change."],
       ["smiselno bi bilo", "it would be advisable", "SMEE-sel-no", "", "Smiselno bi bilo oceniti tveganja.", "It would be advisable to assess risks."],
-      ["v vednost in ravnanje", "for information and action", "v VED-nost", "", "Pošiljamo vsem v vednost.", "We send to all for information."],
+      ["v vednost in ravnanje", "for information and action", "v VED-nost", "", "Dopis pošiljamo vsem oddelkom v vednost in ravnanje.", "We are sending the memo to all departments for information and action."],
       ["soglasje / pooblastilo", "consent / authorisation", "so-GLAHS-yeh", "n", "Potrebujemo pisno soglasje.", "We need written consent."],
-      ["vzročno-posledična zveza", "causal link", "VZROCH-no", "f", "Zveza je dokazana.", "The link is proven."],
+      ["vzročno-posledična zveza", "causal link", "VZROCH-no", "f", "Raziskava je dokazala vzročno-posledično zvezo med spanjem in zbranostjo.", "The study proved a causal link between sleep and concentration."],
       ["utemeljiti stališče", "to substantiate a position", "oo-teh-mel-YEE-tee", "", "Stališče je utemeljil z dokazi.", "He substantiated his position."]
     ],
     lab: {
@@ -699,11 +699,11 @@ const RAW_L: any[] = [
     },
     w: [
       ["narečna raznolikost", "dialectal diversity", "nah-RECH-na", "f", "Slovenija slovi po narečni raznolikosti.", "Slovenia is renowned for dialectal diversity."],
-      ["tonemski naglas", "pitch accent", "to-NEM-skee", "m", "Ohranja tonemski naglas.", "It preserves pitch accent."],
+      ["tonemski naglas", "pitch accent", "to-NEM-skee", "m", "Nekatera narečja še ohranjajo tonemski naglas.", "Some dialects still preserve pitch accent."],
       ["čuj / pubec", "hey / lad", "chooy", "", "Čuj, pubec, kam greš?", "Hey lad, where are you going?"],
       ["nona / nono", "grandmother / grandfather", "NO-na", "", "Pravijo nona in nono.", "They say nona and nono."],
-      ["jezikovna zvrstnost", "linguistic stratification", "yeh-zee-KOV-na", "f", "Govorec prehaja med zvrstmi.", "Speaker transitions between registers."],
-      ["zemljepisna narečna baza", "geographic dialect base", "zem-lyeh-PEES-na", "f", "Poznamo sedem baz.", "We recognise seven bases."]
+      ["jezikovna zvrstnost", "linguistic stratification", "yeh-zee-KOV-na", "f", "Jezikovna zvrstnost se kaže v razliki med knjižnim in pogovornim jezikom.", "Linguistic stratification shows in the difference between standard and colloquial language."],
+      ["zemljepisna narečna baza", "geographic dialect base", "zem-lyeh-PEES-na", "f", "Slovenska narečja delimo na sedem zemljepisnih narečnih baz.", "We divide Slovene dialects into seven geographic dialect bases."]
     ],
     lab: {
       dialogue: [
@@ -730,12 +730,12 @@ const RAW_L: any[] = [
       h: "<p>Known topic (<i>izhodišče</i>) first; new focus (<i>jedro</i>) at the end.</p>"
     },
     w: [
-      ["členitev po aktualnosti", "functional sentence perspective", "chleh-NEE-tev", "f", "Besedni red določa členitev.", "Word order determines structure."],
-      ["slogovna zaznamovanost", "stylistic markedness", "SLO-gov-na", "f", "Uporablja zaznamovane izraze.", "Uses marked expressions."],
-      ["pretanjen občutek za jezik", "refined intuition for language", "preh-TAHN-yen", "m", "Zahteva pretanjen občutek.", "Demands refined intuition."],
-      ["metaforična večplastnost", "metaphorical multilayeredness", "meh-tah-FO-reech-na", "f", "Odseva večplastnost.", "Reflects multilayeredness."],
-      ["retorično vprašanje", "rhetorical question", "reh-TO-reech-no", "n", "Pritegnil je občinstvo.", "Engaged the audience."],
-      ["suvereno obvladovanje", "commanding mastery", "soo-veh-REH-no", "n", "Cilj je suvereno obvladovanje.", "The goal is commanding mastery."]
+      ["členitev po aktualnosti", "functional sentence perspective", "chleh-NEE-tev", "f", "Členitev po aktualnosti določa, katera beseda stoji na koncu stavka.", "Functional sentence perspective decides which word stands at the end of the sentence."],
+      ["slogovna zaznamovanost", "stylistic markedness", "SLO-gov-na", "f", "Pisatelj z izbiro besed doseže močno slogovno zaznamovanost.", "Through word choice the writer achieves strong stylistic markedness."],
+      ["pretanjen občutek za jezik", "refined intuition for language", "preh-TAHN-yen", "m", "Dober prevajalec potrebuje pretanjen občutek za jezik.", "A good translator needs a refined intuition for language."],
+      ["metaforična večplastnost", "metaphorical multilayeredness", "meh-tah-FO-reech-na", "f", "Pesem odlikuje metaforična večplastnost.", "The poem is distinguished by its metaphorical multilayeredness."],
+      ["retorično vprašanje", "rhetorical question", "reh-TO-reech-no", "n", "Z retoričnim vprašanjem je pritegnil občinstvo.", "He engaged the audience with a rhetorical question."],
+      ["suvereno obvladovanje", "commanding mastery", "soo-veh-REH-no", "n", "Cilj tečaja je suvereno obvladovanje jezika.", "The course goal is commanding mastery of the language."]
     ],
     lab: {
       dialogue: [
@@ -762,12 +762,12 @@ const RAW_L: any[] = [
       h: "<p>Combine structural accuracy with pragmatic agility.</p>"
     },
     w: [
-      ["medkulturna zmožnost", "intercultural competence", "med-kool-TOOR-na", "f", "Mojstrstvo je povezano z zmožnostjo.", "Mastery is linked with competence."],
-      ["brati med vrsticami", "to read between the lines", "BRAH-tee", "", "Zna brati med vrsticami.", "Knows how to read between the lines."],
-      ["izpiljen slog", "honed style", "eez-PEEL-yen", "m", "Slovijo po izpiljenem slogu.", "Renowned for honed style."],
-      ["jezikovna kultura", "language cultivation", "yeh-zee-KOV-na", "f", "Skrb za kulturo bogati skupnost.", "Care for cultivation enriches community."],
-      ["poglobljena analiza", "in-depth analysis", "po-glob-LYEH-na", "f", "Analiza razkriva vzorce.", "Analysis reveals patterns."],
-      ["Čestitke za mojstrstvo!", "Congratulations on your mastery!", "cheh-STEET-keh", "", "Osvojili ste celoten program!", "You mastered the entire program!"]
+      ["medkulturna zmožnost", "intercultural competence", "med-kool-TOOR-na", "f", "Za delo v tujini je ključna medkulturna zmožnost.", "Intercultural competence is key for working abroad."],
+      ["brati med vrsticami", "to read between the lines", "BRAH-tee", "", "Dober bralec zna brati med vrsticami.", "A good reader knows how to read between the lines."],
+      ["izpiljen slog", "honed style", "eez-PEEL-yen", "m", "Njeni eseji slovijo po izpiljenem slogu.", "Her essays are renowned for their honed style."],
+      ["jezikovna kultura", "language cultivation", "yeh-zee-KOV-na", "f", "Skrb za jezikovno kulturo bogati vso skupnost.", "Care for language cultivation enriches the whole community."],
+      ["poglobljena analiza", "in-depth analysis", "po-glob-LYEH-na", "f", "Poglobljena analiza razkriva skrite vzorce.", "An in-depth analysis reveals hidden patterns."],
+      ["Čestitke za mojstrstvo!", "Congratulations on your mastery!", "cheh-STEET-keh", "", "Čestitke za mojstrstvo — osvojili ste celoten program!", "Congratulations on your mastery — you have completed the whole programme!"]
     ],
     lab: {
       dialogue: [
@@ -837,7 +837,7 @@ const EXTRA_MODULES: any[] = [
     id:27,tier:"A1",lvl:"A1 · Beginner Foundations",e:"👨‍👩‍👧",t:"Family, People & Descriptions",sl:"Družina, ljudje in opisi",tag:"gender",dur:"18 min",
     desc:"Talk about family members, describe people, and match nouns, possessives and adjectives for gender and number.",
     lessons:[{id:"27.1",title:"Family members & relationships",summary:"Mama, oče, brat, sestra, partner …"},{id:"27.2",title:"Adjectives and agreement",summary:"Dober/dobra/dobro; moj/moja/moje."},{id:"27.3",title:"Describing appearance and personality",summary:"Simple descriptions with je, ima and adjective agreement."}],
-    g:{t:"Adjective and possessive agreement",h:"<p>Adjectives and possessives agree with the noun in gender and number: <b>moj brat</b> (masculine), <b>moja sestra</b> (feminine), <b>moje mesto</b> (neuter). For two, notice the noun forms <i>dva brata, dve sestri, dve mesti</i>. Compare <i>prijazen oče, prijazna mama, prijazno dete</i>.</p>"},
+    g:{t:"Adjective and possessive agreement",h:"<p>Adjectives and possessives agree with the noun in gender and number: <b>moj brat</b> (masculine), <b>moja sestra</b> (feminine), <b>moje mesto</b> (neuter). For two, notice the noun forms <i>dva brata, dve sestri, dve mesti</i>. Compare <i>prijazen oče, prijazna mama, prijazno dekle</i>.</p>"},
     w:[["družina","family","droo-ZHEE-na","f","Moja družina živi blizu Maribora.","My family lives near Maribor."],["starši","parents","STAH-rshee","m","Moji starši živijo na podeželju.","My parents live in the countryside."],["bratranec","male cousin","brah-TRAH-nets","m","Moj bratranec študira v Kopru.","My male cousin studies in Koper."],["sestra","sister","SEHS-tra","f","Moja sestra je zelo zabavna.","My sister is very funny."],["prijazen / prijazna","kind, friendly","pree-YAH-zen / -na","","Naš sosed je prijazen.","Our neighbour is friendly."],["visok / visoka","tall","VEE-sok / VEE-so-ka","","Moja mama je visoka.","My mother is tall."]],
     lab:{dialogue:[["Ali imaš brate ali sestre?","Do you have brothers or sisters?"],["Imam enega brata in dve sestri.","I have one brother and two sisters."],["Kakšna je tvoja sestra?","What is your sister like?"],["Je prijazna, ustvarjalna in zelo zabavna.","She is kind, creative and very funny."]],reading:"To je moja družina. Moj oče je visok in ima rjave lase. Mama je prijazna in rada bere. Imam mlajšega brata, ki študira, in starejšo sestro, ki dela v Ljubljani.",prompt:"Describe three people in your family or chosen family. Use at least four adjectives and two possessive forms.",pron:"Keep adjective endings clear: prijazen, prijazna, prijazno. Listen for the final vowel and repeat each phrase as a complete unit.",culture:"Family vocabulary can include close friends and chosen family too. When unsure about someone's relationship, ask politely rather than assume."}
   },
@@ -975,7 +975,7 @@ const EXTRA_MODULES: any[] = [
     lessons:[{id:"44.1",title:"Rental listings & contracts",summary:"Najemnina, varščina, stroški, pogodba."},{id:"44.2",title:"Household repairs & utilities",summary:"Ogrevanje ne deluje, pipa pušča."},{id:"44.3",title:"Polite neighbourly requests",summary:"Bi lahko stišali glasbo po deseti uri?"}],
     g:{t:"Negation & quantity in Genitive (rodilnik)",h:"<p>In rental descriptions, negated existence uses <b>ni + genitive</b>: <i>Stanovanje nima balkona. V sobi ni mize.</i> Notice how the masculine/neuter ending shifts to <b>-a</b> and feminine <b>-a</b> shifts to <b>-e</b> (<i>ni kuhinje</i>).</p>"},
     w:[["najemnina","monthly rent","nah-yem-NEE-nah","f","Mesečna najemnina ne vključuje stroškov.","The monthly rent does not include utilities."],["varščina","security deposit","varsh-CHEE-nah","f","Ob podpisu pogodbe plačamo varščino.","When signing the contract we pay a deposit."],["stroški","utility costs","STROHSH-kee","m","Pozimi so stroški ogrevanja višji.","In winter heating costs are higher."],["najemodajalec","landlord","nah-yeh-mo-dah-YAH-lets","m","Poklical sem najemodajalca glede okna.","I called the landlord about the window."],["puščati","to leak","POOSH-chah-tee","","Pipa v kopalnici žal pušča.","Unfortunately the bathroom tap is leaking."],["hišni red","house rules","HEESH-nee red","m","Prosimo, upoštevajte hišni red.","Please observe the house rules."]],
-    lab:{dialogue:[["Dober dan, kličem glede oglasa za dvosobno stanovanje.","Good day, I’m calling about the two-room apartment ad."],["Pozdravljeni! Stanovanje je še prosto in ima balkon.","Hello! The flat is still available and has a balcony."],["Kolikšni so približni mesečni stroški?","Roughly how much are the monthly utilities?"]],reading:"Ko najamete stanovanje v Sloveniji, najprej podpišete najemno pogodbo in plačate varščino. Pomembno je preveriti, ali so mesečni stroški elektrike in ogrevanja vključeni v ceno. Dobri odnosi s sosedi se začnejo s prijaznim pozdravom na stopnišču.",prompt:"Write or speak a short polite message to a landlord reporting a minor heating issue and asking when someone can inspect it.",pron:"Practise the cluster vrš/varšč in varščina cleanly without inserting an extra vowel.",culture:"Apartment buildings post hišni red (house rules), usually noting quiet hours (nočni mir) between 22:00 and 06:00."}
+    lab:{dialogue:[["Dober dan, kličem glede oglasa za dvosobno stanovanje.","Good day, I’m calling about the two-room apartment ad."],["Pozdravljeni! Stanovanje je še prosto in ima balkon.","Hello! The flat is still available and has a balcony."],["Kolikšni so približni mesečni stroški?","Roughly how much are the monthly utilities?"]],reading:"Ko najamete stanovanje v Sloveniji, najprej podpišete najemno pogodbo in plačate varščino. Pomembno je preveriti, ali so mesečni stroški elektrike in ogrevanja vključeni v ceno. Dobri odnosi s sosedi se začnejo s prijaznim pozdravom na stopnišču.",prompt:"Write or speak a short polite message to a landlord reporting a minor heating issue and asking when someone can inspect it.",pron:"Practise the ršč cluster in varščina cleanly without inserting an extra vowel.",culture:"Apartment buildings post hišni red (house rules), usually noting quiet hours (nočni mir) between 22:00 and 06:00."}
   },
   {
     id:45,tier:"B1",lvl:"B1 · Independent Communication",e:"🥗",t:"Health, Wellbeing & Active Lifestyle",sl:"Zdravje, dobro počutje in gibanje",tag:"aspect",dur:"22 min",
@@ -1031,7 +1031,7 @@ const EXTRA_MODULES: any[] = [
     lessons:[{id:"51.1",title:"Epistemic stance & nuance",summary:"Domnevamo lahko, da …; težko je trditi brez pridržka."},{id:"51.2",title:"Consciousness, memory & identity",summary:"Zavest, zaznava, spomin, vrednota, dvom."},{id:"51.3",title:"Synthesising counterarguments",summary:"Paradoks je v tem, da …; kljub prividu …"}],
     g:{t:"Nominalizations (-ost, -je) & epistemic stance",h:"<p>Philosophical Slovene relies on abstract nouns ending in <b>-ost</b> (<i>odgovornost, negotovost, minljivost</i>) and verbal nouns in <b>-je</b> (<i>zavedanje, dojemanje</i>), paired with cautious verbs: <i>kaže se, zdi se, nakazuje</i>.</p>"},
     w:[["zavedanje","awareness","zah-VEH-dah-nyeh","n","Samozavedanje je prvi korak k spremembi.","Self-awareness is the first step toward change."],["dojemanje","perception / comprehension","doh-YEH-mah-nyeh","n","Naše dojemanje časa se spreminja.","Our perception of time changes."],["negotovost","uncertainty","neh-go-TOH-vost","f","Človek težko prenaša dolgotrajno negotovost.","Humans struggle to endure prolonged uncertainty."],["vrednota","value (moral/cultural)","vrehd-NOH-tah","f","Solidarnost ostaja temeljna družbena vrednota.","Solidarity remains a fundamental social value."],["paradoks","paradox","pah-rah-DOKS","m","Paradoks izbire pogosto poveča tesnobo.","The paradox of choice often increases anxiety."],["brez pridržka","without reservation","brez pree-DRZH-kah","","Te trditve ne morem sprejeti brez pridržka.","I cannot accept this claim without reservation."]],
-    lab:{dialogue:[["Zakaj se sodobni človek kljub obilju informacij pogosto počuti izgubljenega?","Why do modern people often feel lost despite an abundance of information?"],["Morda prav zato, ker količina podatkov ne nadomesti osebnega premišljevanja in notranjega miru.","Perhaps precisely because the volume of data cannot replace personal reflection and inner peace."]],reading:"Spomin ni zgolj pasiven arhiv preteklih dogodkov, temveč nenehno preoblikovanje pomena v luči sedanjosti. Ko pripovedujemo o preteklosti, hkrati razkrivamo, kdo želimo postati in katere vrednote nas usmerjajo.",prompt:"Reflect in 5 sentences on why uncertainty can foster either anxiety or curiosity, using at least three abstract -ost/-je nouns.",pron:"Practise rhythm in long philosophical sentences by pausing slightly after clause boundaries like temveč and hkrati.",culture:"Slovene philosophical tradition includes thinkers from Alma Karlin’s global reflections to contemporary Ljubljana schools of philosophy."}
+    lab:{dialogue:[["Zakaj se sodobni človek kljub obilju informacij pogosto počuti izgubljenega?","Why do modern people often feel lost despite an abundance of information?"],["Morda prav zato, ker količina podatkov ne nadomesti osebnega premišljevanja in notranjega miru.","Perhaps precisely because the volume of data cannot replace personal reflection and inner peace."]],reading:"Spomin ni zgolj pasiven arhiv preteklih dogodkov, temveč nenehno preoblikovanje pomena v luči sedanjosti. Ko pripovedujemo o preteklosti, hkrati razkrivamo, kdo želimo postati in katere vrednote nas usmerjajo.",prompt:"Reflect in 5 sentences on why uncertainty can foster either anxiety or curiosity, using at least three abstract -ost/-je nouns.",pron:"Practise rhythm in long philosophical sentences by pausing slightly after clause boundaries like temveč and hkrati.",culture:"Slovene philosophical tradition reaches from the Ljubljana Lacanian school to internationally read thinkers such as Slavoj Žižek."}
   },
   {
     id:52,tier:"C1",lvl:"C1 · Advanced Language Competence",e:"📰",t:"Journalism, Satire & Media Literacy",sl:"Novinarstvo, satira in medijska pismenost",tag:"register",dur:"24 min",
@@ -1572,9 +1572,9 @@ export const WOTD_BANK = [
     x: "V klanec gremo umirjeno — počasi se daleč pride.",
     xe: "We take the uphill slope calmly — slow and steady wins the trail.",
     note: "Frequently heard from experienced Slovene hikers ascending Julian Alps trails." },
-  { sl: "malica", en: "mid-morning or work snack / light meal", p: "MAH-lee-tsa", pos: "Noun (f.)", cat: "Slovene Culture",
+  { sl: "malica", en: "mid-morning meal / work or school meal break", p: "MAH-lee-tsa", pos: "Noun (f.)", cat: "Slovene Culture",
     x: "Ob deseti uri gremo s sodelavci na toplo malico.",
-    xe: "At ten o'clock my colleagues and I go for a warm midday meal.",
+    xe: "At ten o'clock my colleagues and I go for a warm mid-morning meal.",
     note: "In Slovenia, schools and workplaces treat 'malica' as an essential social break." },
   { sl: "zdravljica", en: "toast (raising a glass) · national anthem title", p: "ZDRAHV-lyee-tsa", pos: "Noun (f.)", cat: "Heritage",
     x: "Ob koncu večerje je gostitelj povedal lepo zdravljico.",

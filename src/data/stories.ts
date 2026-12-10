@@ -263,12 +263,12 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       {
         type: "cloze",
         narrative: "A local passerby checks his watch and points north toward the boulevard.",
-        promptBefore: "Zdaj je natanko dve",
-        promptAfter: "in trideset minut.",
-        answer: "uri",
-        options: ["uri", "ura", "ure", "ur"],
-        translation: "Right now it is exactly two hours and thirty minutes.",
-        hint: "Number 'dve' takes feminine dual '-i' on 'ura' ('dve uri')."
+        promptBefore: "Zdaj je ura natanko",
+        promptAfter: "treh.",
+        answer: "pol",
+        options: ["pol", "ob", "do", "ura"],
+        translation: "Right now it is exactly half past two.",
+        hint: "Slovene counts half hours toward the next hour: 'pol treh' = 2:30 (literally 'half of three')."
       },
       {
         type: "cloze",
@@ -477,10 +477,10 @@ export const STORY_CHAPTERS: StoryChapter[] = [
         narrative: "Triglavček taps a clawed finger on the bottom of the page, where a friendly note invites you both to follow his route.",
         promptBefore: "Če",
         promptAfter: "imeli čas, obiščite še slap Savica!",
-        answer: "bi",
-        options: ["bi", "bo", "ste", "so"],
-        translation: "If you had time, also visit Savica Waterfall!",
-        hint: "Conditional sentences pair 'če' + invariant particle 'bi' + '-l' participle."
+        answer: "boste",
+        options: ["boste", "bi", "bo", "so"],
+        translation: "If you have time, also visit Savica Waterfall!",
+        hint: "A real condition followed by an imperative uses the future: 'če boste imeli' (if you will have). 'Če bi' is only for hypotheticals."
       }
     ]
   },
@@ -626,7 +626,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
         type: "cloze",
         narrative: "Soon the highway winds down through karst pines because the sea lies just ahead.",
         promptBefore: "Zelo se veseliva obale,",
-        promptAfter: "sva še nikoli videla Pirana.",
+        promptAfter: "še nikoli nisva videla Pirana.",
         answer: "ker",
         options: ["ker", "čeprav", "preden", "dokler"],
         translation: "The two of us are excited for the coast because we have never seen Piran yet.",
@@ -698,7 +698,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
         type: "cloze",
         narrative: "While copying a coastal place name, you ask a question about the faint Venetian ink.",
         promptBefore: "Arhivistka,",
-        promptAfter: "sem pokazal zapisek, je takoj prepoznala pisavo.",
+        promptAfter: "pokazal zapisek, je takoj prepoznala pisavo.",
         answer: "ki sem ji",
         options: ["ki sem ji", "ki sem jo", "ki mi je", "da sem ji"],
         translation: "The archivist to whom I showed the note immediately recognized the handwriting.",
@@ -747,11 +747,11 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       {
         type: "cloze",
         narrative: "Inside sits a map showing wooden dikes and white pyramids of sea salt.",
-        promptBefore: "Prijateljici, ki zbira zgodbe, sem",
-        promptAfter: "takoj poslal fotografijo.",
+        promptBefore: "Fotografijo sem takoj poslal prijateljici, ki",
+        promptAfter: "je shranila v svojo zbirko zgodb.",
         answer: "jo",
         options: ["jo", "je", "ji", "ga"],
-        translation: "To my friend who collects stories, I immediately sent it (the photo).",
+        translation: "I immediately sent the photo to my friend, who saved it in her story collection.",
         hint: "Feminine Accusative 'fotografijo' takes object clitic 'jo'."
       },
       {
@@ -787,11 +787,11 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       {
         type: "cloze",
         narrative: "Because the curator trusts your care for local heritage, he opens the archive drawer.",
-        promptBefore: "Pokazala sva mu najin potni list,",
+        promptBefore: "Pokazala sva mu najina potna lista,",
         promptAfter: "nama je takoj zaupal.",
         answer: "zato",
         options: ["zato", "čeprav", "medtem", "preden"],
-        translation: "The two of us showed him our passport, therefore he trusted us two immediately.",
+        translation: "The two of us showed him our (two) passports, therefore he trusted us two immediately.",
         hint: "'Zato' introduces a clear consequence ('therefore')."
       },
       {
@@ -938,7 +938,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
         type: "cloze",
         narrative: "Sharing dumplings at a long oak table, everyone listens to stories of old alpine shepherds.",
         promptBefore: "Babica nam je povedala staro",
-        promptAfter: "o zlatorogu pod Triglavom.",
+        promptAfter: "o Zlatorogu pod Triglavom.",
         answer: "pripoved",
         options: ["pripoved", "pripovedi", "pesmi", "zgodb"],
         translation: "Grandmother told us an old tale about Zlatorog beneath Triglav.",
@@ -989,11 +989,11 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       {
         type: "cloze",
         narrative: "A brass plaque by the entrance welcomes researchers visiting the alpine ridge.",
-        promptBefore: "V naši raziskovalni postaji",
+        promptBefore: "Na naši raziskovalni postaji",
         promptAfter: "tekoče govorijo trije jeziki.",
         answer: "se",
         options: ["se", "je", "bo", "bi"],
-        translation: "In our research station, three languages are spoken fluently.",
+        translation: "At our research station, three languages are spoken fluently.",
         hint: "Dynamic reflexive passive uses 'se' + plural verb agreeing with 'trije jeziki'."
       },
       {
@@ -1160,7 +1160,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
         type: "cloze",
         narrative: "Still, outlying neighborhoods ask for faster electric shuttles during morning rush hours.",
         promptBefore: "Predmestja potrebujejo pogostejše linije,",
-        promptAfter: "zmanjšajo odvisnost od osebnih vozil.",
+        promptAfter: "zmanjšali odvisnost od osebnih vozil.",
         answer: "da bi",
         options: ["da bi", "ker so", "preden", "kljub temu"],
         translation: "Suburbs need more frequent lines in order to reduce dependence on private cars.",
@@ -1179,12 +1179,12 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       {
         type: "cloze",
         narrative: "A local shopkeeper adds that calmer streets actually encourage pedestrians to linger.",
-        promptBefore: "Odkar je trg zaprt za avtomobile,",
-        promptAfter: "obisk malih trgovin vidno raste.",
+        promptBefore: "Odkar je trg zaprt za avtomobile, obisk malih trgovin",
+        promptAfter: "vidno raste.",
         answer: "namreč",
         options: ["namreč", "ampak", "čeprav", "naj"],
-        translation: "Since the square closed to cars, visits to small shops have namely visibly grown.",
-        hint: "Explanatory particle 'namreč' adds supporting evidence in Slot #2."
+        translation: "Since the square closed to cars, visits to small shops have visibly grown, you see.",
+        hint: "Explanatory particle 'namreč' adds supporting evidence; it never opens a clause, so it follows the first phrase."
       },
       {
         type: "cloze",
@@ -1633,11 +1633,11 @@ export const STORY_CHAPTERS: StoryChapter[] = [
       {
         type: "cloze",
         narrative: "Two cheerful mountaineers from Maribor wave you over with a classic Styrian greeting.",
-        promptBefore: "«",
-        promptAfter: ", pubec, a greš z nama na vrh?» so zaklicali Štajerci.",
+        promptBefore: "»",
+        promptAfter: ", pubec, a greš z nama na vrh?« sta zaklicala Štajerca.",
         answer: "Čuj",
         options: ["Čuj", "Prosim", "Menda", "Vendar"],
-        translation: "'Hey lad, are you coming to the summit with us?' the Styrians called out.",
+        translation: "'Hey lad, are you coming to the summit with the two of us?' the two Styrians called out.",
         hint: "'Čuj, pubec' is the hallmark Styrian informal greeting."
       },
       {
