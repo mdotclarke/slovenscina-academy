@@ -1246,8 +1246,8 @@ export const CONVERSATION_SCENARIOS: ConversationScenario[] = [
           },
           {
             id: 'h2_b',
-            sl: 'Ali sta v stanovanju dovoljena majhen pes ali mačka?',
-            en: 'Are a small dog or a cat allowed in the apartment?',
+            sl: 'Ali je v stanovanju dovoljen majhen pes ali mačka?',
+            en: 'Is a small dog or a cat allowed in the apartment?',
             tone: 'Question',
             isNatural: true,
             feedback: 'Awesome use of the dual form "sta dovoljena" for two items ("pes ali mačka")!',

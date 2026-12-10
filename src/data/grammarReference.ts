@@ -151,7 +151,7 @@ export const VERB_CONJUGATIONS: VerbConjugationItem[] = [
     past: 'jedel / jedla sem',
     future: 'bom jedel / jedla',
     imperative: 'jej / jejte',
-    note: 'Past participle drops the -d- in masculine ("jedel") vs feminine ("jedla").',
+    note: 'The masculine past participle inserts a fill vowel ("jedel"); the other forms don\'t ("jedla", "jedlo", "jedli").',
   },
   {
     inf: 'brati',
