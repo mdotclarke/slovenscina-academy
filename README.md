@@ -6,6 +6,8 @@ I built this while learning Slovene myself, after moving to Slovenia. The textbo
 
 Everything runs in the browser, with no account, no server and no tracking. Your progress stays on your device.
 
+**▶ Try it now: [mdotclarke.github.io/slovenscina-academy](https://mdotclarke.github.io/slovenscina-academy/)**
+
 ---
 
 ## What's inside
@@ -34,6 +36,10 @@ Audio uses your browser's built-in Slovene text-to-speech, with an optional slow
 ---
 
 ## Try it
+
+### In your browser
+
+Open **[mdotclarke.github.io/slovenscina-academy](https://mdotclarke.github.io/slovenscina-academy/)**. Nothing to install, and it works on phones too. Every push to `main` redeploys it automatically.
 
 ### Offline copy (no install)
 

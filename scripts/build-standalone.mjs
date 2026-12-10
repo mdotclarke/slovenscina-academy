@@ -8,7 +8,7 @@ import { join } from 'node:path';
 const dist = join(import.meta.dirname, '..', 'dist');
 let html = readFileSync(join(dist, 'index.html'), 'utf8');
 
-const read = (href) => readFileSync(join(dist, href.replace(/^\//, '')), 'utf8');
+const read = (href) => readFileSync(join(dist, href.replace(/^\.?\//, '')), 'utf8');
 
 let scripts = 0;
 let styles = 0;
