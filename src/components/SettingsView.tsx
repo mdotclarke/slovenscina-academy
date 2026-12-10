@@ -115,7 +115,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     try {
       let blob: Blob | null = null;
       if (window.location.protocol !== 'file:') {
-        const res = await fetch('/slovenscina-academy.html');
+        const res = await fetch('slovenscina-academy.html');
         if (res.ok) {
           const text = await res.text();
           if (text.includes('id="root"') && !text.includes('/src/main.tsx')) {
