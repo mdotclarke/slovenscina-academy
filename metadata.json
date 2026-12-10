@@ -1,0 +1,6 @@
+{
+  "name": "Slovenščina Academy",
+  "description": "CEFR A1–C2 Slovene language learning platform with branching conversation practice, interactive story mode, spaced-repetition flashcards, and grammar lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
